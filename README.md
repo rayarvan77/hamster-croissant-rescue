@@ -1,8 +1,8 @@
 # Hamster vs. Croissant: The Wordless Rescue
 
 ![make.fun](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f.svg)
-![submissions](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/submissions.svg)
-![score](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/score.svg)
+![Rank](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/rayarvan77/hamster-croissant-rescue/rank.svg)
+![Reward](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/rayarvan77/hamster-croissant-rescue/reward.svg)
 
 An entry for the [make.fun](https://make.fun) bounty
 [Hamster vs. Croissant: The Wordless Rescue](https://make.fun/bounty/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f).
